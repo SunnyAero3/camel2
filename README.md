@@ -1,1 +1,1 @@
-https://sunnyaero3.github.io/camel/
+https://sunnyaero3.github.io/camel2/
